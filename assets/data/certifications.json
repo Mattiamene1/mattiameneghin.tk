@@ -1,0 +1,93 @@
+{
+  "_comment": "Certifications that are NOT on Credly. Credly badges are loaded automatically from credly.json. Add a new entry here to show it on the site; 'expires': null means no expiry. 'type' is shown under the name (leave it out for real certifications).",
+  "vendorOrder": ["Rubrik", "NetApp", "Fortinet", "Microsoft", "Paessler", "Libraesva", "Cisco"],
+  "vendors": {
+    "Rubrik":    { "url": "https://www.rubrik.com",            "icon": "bi-shield-lock" },
+    "NetApp":    { "url": "https://www.netapp.com",            "icon": "bi-hdd-stack" },
+    "Fortinet":  { "url": "https://www.fortinet.com",          "icon": "bi-bricks" },
+    "Microsoft": { "url": "https://learn.microsoft.com",       "icon": "bi-microsoft" },
+    "Paessler":  { "url": "https://www.paessler.com",          "icon": "bi-activity" },
+    "Libraesva": { "url": "https://www.libraesva.com",         "icon": "bi-envelope-check" },
+    "Cisco":     { "url": "https://www.netacad.com",           "icon": "bi-diagram-3" }
+  },
+  "certifications": [
+    {
+      "name": "SC-300: Implement an Authentication and Access Management Solution",
+      "issuer": "Microsoft",
+      "type": "Learning path",
+      "image": "assets/img/badges/microsoft/implement-an-authentication-and-access-management-solution.svg",
+      "issued": "2026-06-16",
+      "expires": null,
+      "url": "https://learn.microsoft.com/en-us/training/paths/implement-authentication-access-management-solution/"
+    },
+    {
+      "name": "SC-300: Implement an Identity Management Solution",
+      "issuer": "Microsoft",
+      "type": "Learning path",
+      "image": "assets/img/badges/microsoft/implement-an-identity-management-solution.svg",
+      "issued": "2026-06-16",
+      "expires": null,
+      "url": "https://learn.microsoft.com/en-us/training/paths/implement-identity-management-solution/"
+    },
+    {
+      "name": "Implement Access Management for Apps",
+      "issuer": "Microsoft",
+      "type": "Learning path",
+      "image": "assets/img/badges/microsoft/implement-access-management-for-apps.svg",
+      "issued": "2026-06-16",
+      "expires": null,
+      "url": "https://learn.microsoft.com/en-us/training/paths/implement-access-management-for-apps/"
+    },
+    {
+      "name": "Microsoft Azure Fundamentals: Describe Cloud Concepts",
+      "issuer": "Microsoft",
+      "type": "Learning path",
+      "image": "assets/img/badges/microsoft/microsoft-azure-fundamentals-describe-cloud-concepts.svg",
+      "issued": "2026-06-16",
+      "expires": null,
+      "url": "https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/"
+    },
+    {
+      "name": "Get Started with Microsoft 365 Copilot",
+      "issuer": "Microsoft",
+      "type": "Learning path",
+      "image": null,
+      "issued": "2026-06-16",
+      "expires": null,
+      "url": "https://learn.microsoft.com/en-us/training/"
+    },
+    {
+      "name": "Paessler Certified Monitoring Expert 2025",
+      "issuer": "Paessler",
+      "image": "assets/img/badges/paessler/monitoring-expert-2025.png",
+      "issued": "2025-10-10",
+      "expires": "2027-10-10",
+      "url": "assets/pdf/Certificato_Paessler_Certified_Monitoring_Expert.pdf"
+    },
+    {
+      "name": "Libraesva ESG Certified (Email Security Gateway)",
+      "issuer": "Libraesva",
+      "image": "assets/img/badges/libraesva/esg.png",
+      "issued": "2024-05-03",
+      "expires": "2026-05-03",
+      "url": "assets/pdf/Libraesva_ESG_Fundamentals_Certificate.pdf"
+    },
+    {
+      "name": "Libraesva EA Certified (Email Archiver)",
+      "issuer": "Libraesva",
+      "image": "assets/img/badges/libraesva/ea.png",
+      "issued": "2024-05-03",
+      "expires": "2026-05-03",
+      "url": "assets/pdf/Certificato_Libraesva_EA_Fundamentals.pdf"
+    },
+    {
+      "name": "Email Fundamentals",
+      "issuer": "Libraesva",
+      "type": "Training course",
+      "image": null,
+      "issued": "2024-04-24",
+      "expires": null,
+      "url": "assets/pdf/Certificato_Email_-_Concetti_base.pdf"
+    }
+  ]
+}

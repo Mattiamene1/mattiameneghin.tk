@@ -1,0 +1,262 @@
+{
+  "profile": "https://www.credly.com/users/mattia-meneghin",
+  "updated": "2026-12-05T14:06:56.771Z",
+  "badges": [
+    {
+      "id": "7eaeecb3-bd96-4a3c-91ec-73fd3fa5ea34",
+      "name": "RCRS - Rubrik Cyber Resiliency Specialist",
+      "issuer": "Rubrik",
+      "image": "https://images.credly.com/images/2e57045b-6d0e-4d03-b33e-80d8ab70c1f6/blob",
+      "issued": "2026-11-27",
+      "expires": "2028-11-27",
+      "url": "https://www.credly.com/badges/7eaeecb3-bd96-4a3c-91ec-73fd3fa5ea34",
+      "source": "credly",
+      "bounds": [
+        0,
+        0.001,
+        0.998,
+        0.999
+      ]
+    },
+    {
+      "id": "226c1ed1-222e-4d2c-af1f-d48774efa67a",
+      "name": "RTP - Rubrik Technical Professional",
+      "issuer": "Rubrik",
+      "image": "https://images.credly.com/images/1da94981-9f5e-409a-8582-c9c08cd4ff6e/LOGO_Rubrik_RTP_20210728_v1_.png",
+      "issued": "2026-11-25",
+      "expires": "2028-11-25",
+      "url": "https://www.credly.com/badges/226c1ed1-222e-4d2c-af1f-d48774efa67a",
+      "source": "credly",
+      "bounds": [
+        0.125,
+        0.171,
+        0.875,
+        0.89
+      ]
+    },
+    {
+      "id": "b4b1df1b-3aa7-4e43-b18c-d837e45cabac",
+      "name": "RCCS - Rubrik Certified Cloud Specialist",
+      "issuer": "Rubrik",
+      "image": "https://images.credly.com/images/d5fb69a6-122b-4345-a046-a6ddab8896e8/blob",
+      "issued": "2026-11-24",
+      "expires": "2028-11-24",
+      "url": "https://www.credly.com/badges/b4b1df1b-3aa7-4e43-b18c-d837e45cabac",
+      "source": "credly",
+      "bounds": [
+        0,
+        0,
+        0.998,
+        0.999
+      ]
+    },
+    {
+      "id": "ea08595e-87b1-4e46-93e2-637d5aaff7b5",
+      "name": "Rubrik Certified System Administrator (RCSA)",
+      "issuer": "Rubrik",
+      "image": "https://images.credly.com/images/47078d91-9a87-4283-8c89-e45f2186a95b/image.png",
+      "issued": "2026-11-24",
+      "expires": "2028-11-24",
+      "url": "https://www.credly.com/badges/ea08595e-87b1-4e46-93e2-637d5aaff7b5",
+      "source": "credly",
+      "bounds": [
+        0.01,
+        0.03,
+        0.99,
+        0.968
+      ]
+    },
+    {
+      "id": "123c867c-8253-4f19-b2f6-982aabd6b6cc",
+      "name": "RCDP - Rubrik Cloud Data Protection Technical",
+      "issuer": "Rubrik",
+      "image": "https://images.credly.com/images/a0f716be-f46a-4b0f-a1e3-3780dc018a2a/blob",
+      "issued": "2026-11-23",
+      "expires": "2028-11-23",
+      "url": "https://www.credly.com/badges/123c867c-8253-4f19-b2f6-982aabd6b6cc",
+      "source": "credly",
+      "bounds": [
+        0.003,
+        0.001,
+        0.997,
+        0.997
+      ]
+    },
+    {
+      "id": "15b78fcb-00f0-4a2b-9aba-a47bdcf21998",
+      "name": "NetApp Accredited Cloud Native Associate",
+      "issuer": "NetApp",
+      "image": "https://images.credly.com/images/8baee88f-43b8-47ab-a3ec-a1cd31b92c8f/image.png",
+      "issued": "2026-11-22",
+      "expires": "2028-11-22",
+      "url": "https://www.credly.com/badges/15b78fcb-00f0-4a2b-9aba-a47bdcf21998",
+      "source": "credly",
+      "bounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "2d18bfdc-32de-4b50-9da2-ace9e62a6472",
+      "name": "NetApp Cyber Resilience Associate Accreditation",
+      "issuer": "NetApp",
+      "image": "https://images.credly.com/images/61ac8392-0e8a-4e5e-a66c-8befc6638ed9/blob",
+      "issued": "2026-11-18",
+      "expires": "2028-11-18",
+      "url": "https://www.credly.com/badges/2d18bfdc-32de-4b50-9da2-ace9e62a6472",
+      "source": "credly",
+      "bounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "64859aec-67c1-4d63-948f-568543c77425",
+      "name": "RCDP - Rubrik Cloud Data Protection Sales",
+      "issuer": "Rubrik",
+      "image": "https://images.credly.com/images/8a6e3568-0878-41cb-b144-bcf69de81219/blob",
+      "issued": "2026-10-27",
+      "expires": "2028-10-27",
+      "url": "https://www.credly.com/badges/64859aec-67c1-4d63-948f-568543c77425",
+      "source": "credly",
+      "bounds": [
+        0.003,
+        0,
+        0.997,
+        0.999
+      ]
+    },
+    {
+      "id": "9ddd8aa1-785f-4264-8be3-b769bd803142",
+      "name": "Fortinet FortiGate 7.6 Operator",
+      "issuer": "Fortinet",
+      "image": "https://images.credly.com/images/453a3ef3-b400-4840-91b1-2f1f5157e015/blob",
+      "issued": "2026-09-11",
+      "expires": null,
+      "url": "https://www.credly.com/badges/9ddd8aa1-785f-4264-8be3-b769bd803142",
+      "source": "credly",
+      "bounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "565a8662-d65e-4f70-9ed9-76550a9f62bc",
+      "name": "Fortinet NSE 3 Certified in Cybersecurity",
+      "issuer": "Fortinet",
+      "image": "https://images.credly.com/images/7ca06297-1543-4ed2-b9fc-7f0af8635700/blob",
+      "issued": "2026-09-11",
+      "expires": "2028-09-11",
+      "url": "https://www.credly.com/badges/565a8662-d65e-4f70-9ed9-76550a9f62bc",
+      "source": "credly",
+      "bounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "a13c82d8-01c3-4164-9907-02c89da77fda",
+      "name": "Fortinet Certified Fundamentals Cybersecurity",
+      "issuer": "Fortinet",
+      "image": "https://images.credly.com/images/22a0ece5-ff05-4594-8320-25e55e9ae203/image.png",
+      "issued": "2026-05-23",
+      "expires": "2028-05-23",
+      "url": "https://www.credly.com/badges/a13c82d8-01c3-4164-9907-02c89da77fda",
+      "source": "credly",
+      "bounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "48f03924-f4bd-460c-a342-189f0564ad1e",
+      "name": "Fortinet NSE 1 Certified in Cybersecurity",
+      "issuer": "Fortinet",
+      "image": "https://images.credly.com/images/0dc7965b-8507-4312-9c12-1add6c50fa49/blob",
+      "issued": "2026-05-23",
+      "expires": "2028-09-11",
+      "url": "https://www.credly.com/badges/48f03924-f4bd-460c-a342-189f0564ad1e",
+      "source": "credly",
+      "bounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "d56de871-4cb5-4815-89f4-0bc45cff85ae",
+      "name": "Fortinet NSE 2 Certified in Cybersecurity",
+      "issuer": "Fortinet",
+      "image": "https://images.credly.com/images/a30952f3-f354-4233-b02a-690ffe95d190/blob",
+      "issued": "2026-05-23",
+      "expires": "2028-09-11",
+      "url": "https://www.credly.com/badges/d56de871-4cb5-4815-89f4-0bc45cff85ae",
+      "source": "credly",
+      "bounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "563d60c8-221e-4ab1-b2d5-b1b5cb3c917c",
+      "name": "Getting Started in Cybersecurity 3.0",
+      "issuer": "Fortinet",
+      "image": "https://images.credly.com/images/a27867b1-d64f-4890-b577-89f162015407/blob",
+      "issued": "2026-05-23",
+      "expires": null,
+      "url": "https://www.credly.com/badges/563d60c8-221e-4ab1-b2d5-b1b5cb3c917c",
+      "source": "credly",
+      "bounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "9a68c1c8-2b24-4283-a39a-00cd69472e26",
+      "name": "Introduction to the Threat Landscape 3.0",
+      "issuer": "Fortinet",
+      "image": "https://images.credly.com/images/a06a4e98-21bf-49ab-ad70-c61641f26fc8/blob",
+      "issued": "2026-05-03",
+      "expires": null,
+      "url": "https://www.credly.com/badges/9a68c1c8-2b24-4283-a39a-00cd69472e26",
+      "source": "credly",
+      "bounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "c5733bcf-bd91-4ac8-aaae-d2731c4e5637",
+      "name": "Introduction to Cybersecurity",
+      "issuer": "Cisco",
+      "image": "https://images.credly.com/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png",
+      "issued": "2025-05-08",
+      "expires": null,
+      "url": "https://www.credly.com/badges/c5733bcf-bd91-4ac8-aaae-d2731c4e5637",
+      "source": "credly",
+      "bounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    }
+  ]
+}
